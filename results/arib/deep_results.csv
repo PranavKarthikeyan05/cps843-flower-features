@@ -1,0 +1,4 @@
+method,C,selected_epoch,val_accuracy_%,val_macro_F1
+Frozen ResNet-18 + SVM (baseline),1.0,,77.45098039215686,0.7715177585800593
+Frozen ResNet-18 + SVM (tuned),0.01,,83.03921568627452,0.8266275619022802
+Fine-tuned ResNet-18,,8.0,91.56862745098039,0.9146979545933765
