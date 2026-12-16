@@ -1,0 +1,3 @@
+Method,Test Accuracy (%),Macro-F1,Correct Predictions,Total Images
+Frozen ResNet-18 + SVM (C=0.01),80.19190112213369,0.7878785405857228,4931,6149
+Fine-tuned ResNet-18 (Epoch 8),88.30704179541388,0.8818237061533619,5430,6149

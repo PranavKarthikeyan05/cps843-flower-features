@@ -1,0 +1,18 @@
+{
+  "dataset": "Oxford Flowers-102",
+  "split": "test",
+  "order": "setid.mat tstid",
+  "class_indices": "0-101",
+  "validation_matches_per_model": 1020,
+  "svm_C": 0.01,
+  "fine_tuned_epoch": 8,
+  "batch_size": 32,
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "scikit_learn": "1.6.1",
+  "svm_sha256": "d74611488e49f72aebd2092ab894e4bf7b5a342b61a272b07d4d096a29c42df7",
+  "checkpoint_sha256": "7c6b7987a93da5fed0d06f042224b58c02f10adb77066f66ab8b08ba1cfb456c",
+  "imagenet_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "predictions_sha256": "ecc5fd048fbd9c94c4f514b31c397c12c8ed86bb714292411fe25608b3d5dd5a"
+}
