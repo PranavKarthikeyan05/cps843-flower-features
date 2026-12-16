@@ -1,0 +1,32 @@
+{
+  "HOG + SVM": {
+    "C": 0.001,
+    "val_accuracy_%": 8.53,
+    "val_macro_F1": 0.0722,
+    "converged": true
+  },
+  "LBP + SVM": {
+    "C": 0.001,
+    "val_accuracy_%": 17.35,
+    "val_macro_F1": 0.1355,
+    "converged": true
+  },
+  "HSV + SVM": {
+    "C": 0.1,
+    "val_accuracy_%": 22.35,
+    "val_macro_F1": 0.2025,
+    "converged": true
+  },
+  "LBP+HSV + SVM": {
+    "C": 0.01,
+    "val_accuracy_%": 30.1,
+    "val_macro_F1": 0.268,
+    "converged": true
+  },
+  "HOG+LBP+HSV + SVM": {
+    "C": 0.001,
+    "val_accuracy_%": 19.71,
+    "val_macro_F1": 0.175,
+    "converged": true
+  }
+}
